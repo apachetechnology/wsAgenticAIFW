@@ -87,6 +87,14 @@ This instantiates the *Evasion Attack* concern (attack class 01) for the Percept
 # Citations
   Please cite our work:
 
+  @article{bombieri2026social,<br>
+  title={From Social to Agent Engineering: The Emerging Risks of Autonomy, Delegation, and Operative Power},<br>
+  author={Bombieri, Marco and Gupta, Sandeep and Crispo, Bruno and Giorgini, Paolo},<br>
+  journal={IEEE Access},<br>
+  year={2026},<br>
+  publisher={IEEE}<br>
+}
+
   @article{gupta2026concern,<br>
     title={A concern-oriented governance approach for securing Agentic AI},<br>
     author={Gupta, Sandeep and Bombieri, Marco and Crispo, Bruno and Giorgini, Paolo},<br>
@@ -94,3 +102,5 @@ This instantiates the *Evasion Attack* concern (attack class 01) for the Percept
     doi={https://doi.org/10.21203/rs.3.rs-9632595/v1},<br>
     publisher={Springer}<br>
   }
+
+  
