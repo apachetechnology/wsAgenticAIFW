@@ -92,6 +92,7 @@ This instantiates the *Evasion Attack* concern (attack class 01) for the Percept
   author={Bombieri, Marco and Gupta, Sandeep and Crispo, Bruno and Giorgini, Paolo},<br>
   journal={IEEE Access},<br>
   year={2026},<br>
+  doi={10.1109/ACCESS.2026.3758302},<br>
   publisher={IEEE}<br>
 }
 
